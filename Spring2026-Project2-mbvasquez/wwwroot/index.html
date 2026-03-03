@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Crimson Crest Search</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+            integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+            crossorigin="anonymous">
+    </script>
+    <!-- jQueryUI-->
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css"
+          integrity="sha512-k0u6mixrDpfcaeu7sUpo4OcH8rfxzgXtiqauVEbd6CXNo6Sa0SuVkxbWvT7SiPKvNpfovncDTNvm3yX1I+xiNQ=="
+          crossorigin="anonymous">
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.js"
+            integrity="sha512-nF9ZY+o4GTMKGuKfrwYSdqrbG59QLhdJgtXOPiRZ4CkswwdjyTaPn0qvbRoIsih0ZbEKfCN9dU7lhqkIQUdY/A=="
+            crossorigin="anonymous">
+    </script>
+    <script>
+        $(function () {
+            $("#time").dialog({ autoOpen: false });
+        });
+    </script>
+</head>
+<body>
+    <header>
+        <h1 id="title">Crimson Crest Search</h1>
+    </header>
+    <div id="wrapper">
+        <div>
+            <input type="text" id="query">
+            <button id="search">Search</button>
+            <button id="currentTime">Current time</button>
+            <button id="lucky">I'm feeling lucky</button>
+        </div>
+    </div>
+    <div id="searchArea">
+        <div>
+            <div id="searchResults" style="display:none"></div>
+            <div id="time" title="Current Time"></div>
+        </div>
+    </div>
+    <script src="js/search.js"></script>
+    <script src="js/date.js"></script>
+    <script src="js/imageCycler.js"></script>
+    <script src="js/lucky.js"></script>
+    <script src="js/theme.js"></script>
+</body>
+</html>

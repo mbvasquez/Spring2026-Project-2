@@ -1,0 +1,62 @@
+﻿body {
+    background-image: url(https://images.unsplash.com/photo-1768834582204-3430797f89be?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: system-ui, Arial;
+    color: #350202;
+}
+
+#searchResults {
+    background-color: #e3c1c9e6;
+    width: fit-content;
+    padding: 10px;
+    margin: 10px 10px 10px 0px;
+    border: 2px solid;
+    border-radius: 10px;
+}
+
+#title {
+    width: fit-content;
+    background-color: #ed143da8;
+    color: white;
+    border: 2px solid black;
+    padding: 8px;
+    font-size: 40px;
+    border-radius: 10px;
+}
+
+img {
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+#wrapper, #wrapper > div > div, #searchArea, header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#query {
+    width: 300px;
+    height: 25px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+#search, #currentTime, #lucky {
+    border-radius: 10px;
+}
+
+a:link {
+    color: rgb(236, 9, 9);
+}
+
+a:visited {
+    color: rgb(136, 12, 3);
+}
+
+a:hover {
+    color: rgb(255, 57, 57);
+}
