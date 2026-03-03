@@ -17,8 +17,8 @@ function doSearch() {
     const searchVal = encodeURIComponent($('#query').val());
     $.ajax('https://google.serper.dev/search?q=' + searchVal + '&apiKey=0ae4269e984814aec755a474b807bb1bad6ad68b')
     .done(function (data) {
-        console.log(data);
         let results = '';
+        // Knowledge Graph
         if ("knowledgeGraph" in data) {
             results += `<div id="knowledgeGraph"><h3>${data.knowledgeGraph.title}</h3><p>${data.knowledgeGraph.type}</p>`;
             if ("imageUrl" in data.knowledgeGraph) {
@@ -42,12 +42,14 @@ function doSearch() {
                 results += '</ul>'
             }
             results += '</div>';
-        } 
+        }
+        // Search Results
         results += '<div id="results"><h3>Search Results</h3>';
         for (let i = 0; i < data.organic.length; i++) {
             results += `<p><b>${data.organic[i].title}</b> | <a href="${data.organic[i].link}" target="_blank">
                 ${data.organic[i].link}</a><br>${data.organic[i].snippet}</p><br>`;
         }
+        // People also ask for
         results += '</div>';
         if ("peopleAlsoAsk" in data) {
             results += '<div id="peopleAlsoAsk"><h3>People also search for</h3>';
@@ -60,6 +62,7 @@ function doSearch() {
             }
             results += '</div>';
         }
+        // Related Searches
         if ("relatedSearches" in data) {
             results += '<div id="relatedSearches"><h3>Related Searches</h3><ul>';
             for (let i = 0; i < data.relatedSearches.length; i++) {
